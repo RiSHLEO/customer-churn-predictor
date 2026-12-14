@@ -20,6 +20,18 @@ Customer churn is one of the most costly problems for subscription businesses. A
 
 ---
 
+## Charts
+
+| Churn by contract type | Churn by tenure |
+|---|---|
+| ![Churn by contract](data/churn_by_contract.png) | ![Churn by tenure](data/churn_by_tenure.png) |
+
+| Feature importance | Confusion matrix (final model) |
+|---|---|
+| ![Feature importance](data/feature_importance.png) | ![Confusion matrix](data/confusion_matrix.png) |
+
+---
+
 ## Model Performance
 
 | Model | Recall (Churners) | Precision | Accuracy |
@@ -31,6 +43,14 @@ Customer churn is one of the most costly problems for subscription businesses. A
 **Final model:** XGBoost with decision threshold tuned to 0.4, achieving **74% recall on churners.**
 
 Recall was prioritised over accuracy because missing a churner (false negative) is more costly than a false alarm (false positive) — a missed churner is a lost customer, while a false alarm results in an unnecessary but cheap retention offer.
+
+---
+
+## Notebooks
+
+- `notebooks/01_eda.ipynb`: exploratory analysis
+- `notebooks/02_features.ipynb`: cleaning and feature engineering
+- `notebooks/03_modelling.ipynb`: Random Forest and XGBoost comparison and threshold tuning
 
 ---
 
